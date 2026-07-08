@@ -1,5 +1,4 @@
-# Sistema de moderación de imágenes con overlay promocional — Reporte técnico
-
+# Sistema de moderación de imágenes
 Autor: Mateo García.
 
 Este documento describe, de punta a punta, cómo abordé el problema de detectar imágenes de publicaciones
