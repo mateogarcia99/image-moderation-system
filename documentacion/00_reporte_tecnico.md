@@ -229,7 +229,7 @@ Acá trabajé en dos partes: mejorar *cuánto texto se lee* y decidir *cómo cla
 
 ---
 
-## 7. Resultado integrado (honesto)
+## 7. Resultado integrado
 
 Combinando los dos frentes y **reponderando a producción** (comparable de frente con el sistema actual):
 
@@ -239,7 +239,7 @@ Combinando los dos frentes y **reponderando a producción** (comparable de frent
 | Recall | 99,0% [96,8 – 100] | **64,0%** [52,6 – 76,0] | ≥ 95% |
 | F1 | 44,9% | **67,3%** | — |
 
-La lectura honesta: **la precisión sube de 29% a 71%** (2,4×), que es el problema que importaba, y el F1
+**La precisión sube de 29% a 71%** (2,4×), que es el problema que importaba, y el F1
 pasa de 45% a 67%. Pero **a costa del recall (99% → 64%)**, y **no alcanzo el 95/95**. En otras palabras,
 esta primera iteración se parece a lo que había pero **un poco mejor**, con el problema principal (los
 falsos positivos) claramente atacado y una regresión en recall que hay que recuperar. El recall lo arrastra
