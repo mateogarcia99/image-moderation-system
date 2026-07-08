@@ -216,3 +216,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+#Claude
+.claude
+CLAUDE.md
+
+#Archivos extra
+reto-tecnico.pdf
+
+# Golden set — imágenes descargadas (pesadas, no versionar)
+golden_set/images/
